@@ -1,0 +1,75 @@
+body {
+
+font-family: Arial;
+
+background: #f4f4f4;
+
+text-align: center;
+
+}
+
+.progress-container {
+
+width: 80%;
+
+height: 30px;
+
+background: #ddd;
+
+margin: auto;
+
+border-radius: 20px;
+
+}
+
+#progress-bar {
+
+height: 30px;
+
+width: 0%;
+
+background: orange;
+
+border-radius: 20px;
+
+}
+
+#nuits {
+
+display: flex;
+
+flex-wrap: wrap;
+
+justify-content: center;
+
+}
+
+.nuit {
+
+background: white;
+
+width: 100px;
+
+height: 100px;
+
+margin: 10px;
+
+border-radius: 15px;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+cursor: pointer;
+
+}
+
+.active {
+
+background: orange;
+
+color: white;
+
+}
